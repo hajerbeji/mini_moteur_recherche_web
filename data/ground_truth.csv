@@ -1,0 +1,11 @@
+query_id,query_text,relevant_doc_ids
+1,musique,doc35 doc40 doc1
+2,guerre,doc14 doc36 doc16
+3,politique,doc61 doc16 doc36
+4,rock,doc1 doc40 doc77
+5,cinéma,doc3 doc47 doc103
+6,internet,doc76 doc58 doc12
+7,ordinateur,doc17 doc50 doc81
+8,art,doc4 doc31 doc13
+9,france,doc78 doc86 doc33
+10,science,doc103 doc44 doc89

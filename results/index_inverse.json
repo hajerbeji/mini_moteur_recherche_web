@@ -1,0 +1,276 @@
+{
+  "index": {
+    "blockchain": [
+      1,
+      2,
+      7,
+      10
+    ],
+    "technolog": [
+      1,
+      10
+    ],
+    "registr": [
+      1,
+      4
+    ],
+    "distribu": [
+      1
+    ],
+    "garant": [
+      1
+    ],
+    "sécur": [
+      1,
+      4
+    ],
+    "transact": [
+      1,
+      4,
+      8
+    ],
+    "san": [
+      1,
+      3,
+      6,
+      7
+    ],
+    "autor": [
+      1
+    ],
+    "central": [
+      1
+    ],
+    "bitcoin": [
+      2
+    ],
+    "cryptomonnai": [
+      2,
+      8
+    ],
+    "plus": [
+      2
+    ],
+    "connu": [
+      2
+    ],
+    "fonction": [
+      2
+    ],
+    "publiqu": [
+      2,
+      9
+    ],
+    "utilis": [
+      2,
+      3,
+      5,
+      10
+    ],
+    "minag": [
+      2,
+      8
+    ],
+    "preuv": [
+      2
+    ],
+    "travail": [
+      2
+    ],
+    "financ": [
+      3
+    ],
+    "décentralis": [
+      3,
+      10
+    ],
+    "def": [
+      3
+    ],
+    "contrat": [
+      3,
+      7,
+      10
+    ],
+    "intelligent": [
+      3,
+      6,
+      7,
+      10
+    ],
+    "jeton": [
+      3
+    ],
+    "offrir": [
+      3
+    ],
+    "servic": [
+      3
+    ],
+    "financi": [
+      3
+    ],
+    "intermédiair": [
+      3
+    ],
+    "bancair": [
+      3
+    ],
+    "comprendr": [
+      4
+    ],
+    "faut": [
+      4
+    ],
+    "étudi": [
+      4
+    ],
+    "consensus": [
+      4
+    ],
+    "cryptograph": [
+      4,
+      9
+    ],
+    "immuabl": [
+      4
+    ],
+    "cybersécur": [
+      5
+    ],
+    "proteg": [
+      5
+    ],
+    "system": [
+      5,
+      6,
+      10
+    ],
+    "informat": [
+      5
+    ],
+    "contr": [
+      5
+    ],
+    "menac": [
+      5
+    ],
+    "malveil": [
+      5
+    ],
+    "chiffr": [
+      5,
+      9
+    ],
+    "authentif": [
+      5
+    ],
+    "apprentissag": [
+      6
+    ],
+    "automat": [
+      6
+    ],
+    "sous": [
+      6
+    ],
+    "domain": [
+      6
+    ],
+    "artificiel": [
+      6
+    ],
+    "permet": [
+      6
+    ],
+    "apprendr": [
+      6
+    ],
+    "programm": [
+      6,
+      7
+    ],
+    "explicit": [
+      6
+    ],
+    "auto": [
+      7
+    ],
+    "exécut": [
+      7
+    ],
+    "exécutent": [
+      7
+    ],
+    "intervent": [
+      7
+    ],
+    "humain": [
+      7
+    ],
+    "consomm": [
+      8
+    ],
+    "beaucoup": [
+      8
+    ],
+    "énerg": [
+      8
+    ],
+    "valid": [
+      8
+    ],
+    "sécuris": [
+      8
+    ],
+    "réseau": [
+      8
+    ],
+    "asymetr": [
+      9
+    ],
+    "repos": [
+      9
+    ],
+    "deux": [
+      9
+    ],
+    "clé": [
+      9
+    ],
+    "priv": [
+      9
+    ],
+    "déchiffr": [
+      9
+    ],
+    "messag": [
+      9
+    ],
+    "éliminent": [
+      10
+    ],
+    "besoin": [
+      10
+    ],
+    "tier": [
+      10
+    ],
+    "confianc": [
+      10
+    ]
+  },
+  "doc_count": 11,
+  "doc_lengths": {
+    "1": 10,
+    "2": 11,
+    "3": 13,
+    "4": 9,
+    "5": 10,
+    "6": 12,
+    "7": 10,
+    "8": 9,
+    "9": 12,
+    "10": 11
+  }
+}
